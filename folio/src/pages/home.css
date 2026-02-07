@@ -1,0 +1,153 @@
+/* ===== General Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* ===== HERO SECTION ===== */
+#home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 100px 10%;
+  background: linear-gradient(135deg, #eaf1ff, #ffffff);
+  gap: 40px;
+}
+
+/* ===== LEFT SIDE: TEXT CONTENT ===== */
+.home-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+#home h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #2b2b2b;
+  margin-bottom: 15px;
+}
+
+.highlight {
+  color: #007bff;
+  font-weight: 600;
+}
+
+#home p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* ===== Typing Animation ===== */
+.wave {
+  display: inline-block;
+  animation: wave 1.8s infinite;
+}
+
+@keyframes wave {
+  0% { transform: rotate(0deg); }
+  20% { transform: rotate(20deg); }
+  40% { transform: rotate(-10deg); }
+  60% { transform: rotate(20deg); }
+  80% { transform: rotate(-5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* ===== Buttons ===== */
+.home-buttons {
+  margin-top: 20px;
+}
+
+/* ===== Buttons (works for both <button> and <a>) ===== */
+.home-buttons button,
+.home-buttons a {
+  display: inline-block;
+  margin: 8px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  background-color: #007bff;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none; /* important for <a> */
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.home-buttons button:hover,
+.home-buttons a:hover {
+  transform: translateY(-2px);
+  background-color: #0056b3;
+}
+
+
+/* ===== RIGHT SIDE: PROFILE IMAGE ===== */
+#profile {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#profile img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #fff;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+
+#profile img:hover {
+  transform: scale(1.07);
+  box-shadow: 0px 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 992px) {
+  #home {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 80px 5%;
+  }
+
+  .home-content {
+    max-width: 100%;
+  }
+
+  #home h1 {
+    font-size: 2.2rem;
+  }
+
+  #home p {
+    font-size: 1rem;
+  }
+
+  #profile img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  #hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-buttons button {
+    width: 100%;
+    margin: 10px 0;
+  }
+}
